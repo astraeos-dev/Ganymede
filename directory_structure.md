@@ -5,6 +5,7 @@
 ```
 ui/
 ├── components/
+│   ├── AstraeosLogo.kt
 │   ├── CalculatorDisplay.kt
 │   ├── Keypad.kt
 │   ├── ResultField.kt
