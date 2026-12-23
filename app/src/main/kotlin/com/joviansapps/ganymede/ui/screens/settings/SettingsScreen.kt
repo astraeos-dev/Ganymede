@@ -26,6 +26,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.joviansapps.ganymede.R
+import com.joviansapps.ganymede.ui.components.AstraeosLogo
 import com.joviansapps.ganymede.viewmodel.NumberFormatMode
 import com.joviansapps.ganymede.viewmodel.SettingsDefaults
 import com.joviansapps.ganymede.viewmodel.SettingsUiState
@@ -180,6 +181,8 @@ private fun AboutSettings() {
             label = stringResource(R.string.about_licenses),
             onClick = { /* TODO: Navigate to licenses screen */ }
         )
+        HorizontalDivider(modifier = Modifier.padding(vertical = 8.dp))
+        AstraeosLogo(modifier = Modifier.padding(top = 20.dp, bottom = 8.dp))
     }
 }
 

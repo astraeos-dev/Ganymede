@@ -14,7 +14,9 @@
 **Essayer** : la plupart des outils sont aussi dans la [version web](https://astraeos-dev.github.io/Gaia/#/ganymede),
 sans installation. Une idée, un problème ? [Ouvrir une demande](https://github.com/astraeos-dev/Ganymede/issues/new/choose).
 
-**Projet actif** · un des projets d'Astraeos : [site web](https://astraeos-dev.github.io/Gaia/#/ganymede) ·
+<a href="https://astraeos-dev.github.io/Gaia/"><img src="assets/brand/astraeos-signature.svg" height="48" alt="Astræos"></a>
+
+**Projet actif** · un des projets d'Astræos : [site web](https://astraeos-dev.github.io/Gaia/#/ganymede) ·
 [Céleste](https://github.com/astraeos-dev/Celeste_App) · [Céleste pour Home Assistant](https://github.com/astraeos-dev/Celeste_HA)
 
 ---
